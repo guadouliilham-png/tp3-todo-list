@@ -1,22 +1,37 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <title>Connexion - To Do List</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Connexion - To Do List</title>
+<style>
+body{background:#e0efff;font-family:Arial,sans-serif;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+.card{background:white;padding:30px;border-radius:12px;width:320px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+input{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;box-sizing:border-box;font-size:15px}
+button{width:100%;padding:12px;background:#2563eb;color:white;border:none;border-radius:8px;font-size:16px;cursor:pointer;margin-top:10px}
+button:hover{background:#1d4ed8}
+a{color:#2563eb;text-decoration:none;font-size:14px}
+.test{margin-top:15px;font-size:14px;color:#333;background:#eef4ff;padding:10px;border-radius:8px}
+</style>
 </head>
 <body>
-  <div class="container">
-    <h1>Connexion</h1>
-    <form id="formulaire">
-      <label>Nom d'utilisateur :</label>
-      <input type="text" id="username" required>
-      <label>Mot de passe :</label>
-      <input type="password" id="password" required>
-     <p id="message" style="color:red"></p>
-    <button type="submit" id="bouton">Se connecter</button>
-    </form>
-  </div>
-  <script src="js/login.js"></script>
+<div class="card">
+<h2>Connexion</h2>
+<input type="text" id="username" placeholder="Nom d'utilisateur">
+<input type="password" id="password" placeholder="Mot de passe">
+<button onclick="login()">Se connecter</button>
+<p><a href="#">Mot de passe oublié ?</a></p>
+<p>Pas encore de compte ? <a href="#">S'inscrire</a></p>
+<div class="test">Nom d'utilisateur de test : <b>Salma</b><br>Mot de passe de test : <b>javascript2026</b></div>
+<p id="msg" style="color:red;"></p>
+</div>
+<script>
+function login(){
+var u=document.getElementById("username").value;
+var p=document.getElementById("password").value;
+if(u==="Salma"&&p==="javascript2026"){window.location.href="index.html";}
+else{document.getElementById("msg").innerText="Nom d'utilisateur ou mot de passe incorrect";}
+}
+</script>
 </body>
 </html>
