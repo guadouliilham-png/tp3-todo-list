@@ -1,0 +1,19 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f0f2f5; display: flex; justify-content: center; padding: 30px; }
+.container { background: white; width: 100%; max-width: 500px; padding: 25px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+h1 { text-align: center; color: #1a73e8; }
+label { display: block; margin-top: 15px; font-weight: bold; }
+input[type="text"], input[type="password"] { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 6px; }
+button { background: #1a73e8; color: white; border: none; padding: 10px 15px; border-radius: 6px; cursor: pointer; margin-top: 10px; }
+button:hover { background: #1557b0; }
+button:disabled { background: #aaa; }
+#deconnexion, #supprimer-terminees { background: #dc3545; }
+#message { min-height: 20px; font-weight: bold; }
+#message.erreur, .erreur-text { color: red; }
+#liste { list-style: none; padding: 0; }
+#liste li { display: flex; gap: 10px; align-items: center; padding: 10px; border-bottom: 1px solid #eee; }
+#liste li.terminee span { text-decoration: line-through; color: #999; }
+.filtres { display: flex; gap: 5px; margin: 15px 0; }
+.filtre { background: #eee; color: #333; }
+.filtre.actif { background: #1a73e8; color: white; }
+.info { text-align: center; color: #666; font-size: 13px; }
